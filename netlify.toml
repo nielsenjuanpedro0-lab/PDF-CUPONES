@@ -1,0 +1,7 @@
+[[redirects]]
+from = "/webhook/*"
+to = "https://ascia-project-n8n.nsfvmr.easypanel.host/webhook/:splat"
+status = 200
+force = true
+[redirects.headers]
+Access-Control-Allow-Origin = "*"
